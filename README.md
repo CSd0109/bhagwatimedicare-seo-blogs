@@ -6,22 +6,28 @@ Automated daily SEO content & product guide repository for **Bhagwati Medicare P
 
 ---
 
-## Latest Product SEO Guides (5 live — [View Full Index](./PRODUCTS_INDEX.md))
+## Latest Product SEO Guides (10 live — [View Full Index](./PRODUCTS_INDEX.md))
 
 | Date | Product | Price in Nepal | Guide | Official Page |
 |---|---|---|---|---|
+| 2026-12-23 | **Yuwell Oxygen Concentrators Price In Nepal** | NPR 58500 | [Read Guide](./products/yuwell-oxygen-concentrators-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/yuwell-oxygen-concentrators-price-in-nepal/) |
+| 2026-12-23 | **Oxymed Oxygen Concentrator Price In Nepal** | NPR 58000 | [Read Guide](./products/oxymed-oxygen-concentrator-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/oxymed-oxygen-concentrator-price-in-nepal/) |
 | 2026-12-23 | **Oxygen Concentrator 5l Price In Nepal** | NPR 49000 | [Read Guide](./products/oxygen-concentrator-5l-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/oxygen-concentrator-5l-price-in-nepal/) |
+| 2026-12-23 | **Oxy Med 10 Liter Oxygen Concentrator Price In Nepal** | NPR 98000 | [Read Guide](./products/oxy-med-10-liter-oxygen-concentrator-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/oxy-med-10-liter-oxygen-concentrator-price-in-nepal/) |
 | 2026-12-23 | **Owgels 5l Oxygen Concentrator Price In Nepal** | NPR 55000 | [Read Guide](./products/owgels-5l-oxygen-concentrator-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/owgels-5l-oxygen-concentrator-price-in-nepal/) |
 | 2026-12-23 | **Longfian Scitech Jay 5bw Medical Oxygen Concentrator Price In Nepal** | NPR 52000 | [Read Guide](./products/longfian-scitech-jay-5bw-medical-oxygen-concentrator-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/longfian-scitech-jay-5bw-medical-oxygen-concentrator-price-in-nepal/) |
+| 2026-12-23 | **Longfian Oxygen Concentrator Price In Nepal** | NPR 72000 | [Read Guide](./products/longfian-oxygen-concentrator-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/longfian-oxygen-concentrator-price-in-nepal/) |
+| 2026-12-23 | **Longfian Oxygen Concentrator 5l Jay 5aw Price In Nepal** | NPR 65000 | [Read Guide](./products/longfian-oxygen-concentrator-5l-jay-5aw-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/longfian-oxygen-concentrator-5l-jay-5aw-price-in-nepal/) |
 | 2026-12-23 | **Dynmed Oxygen Concentrator Price In Nepal** | NPR 48000 | [Read Guide](./products/dynmed-oxygen-concentrator-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/dynmed-oxygen-concentrator-price-in-nepal/) |
 | 2026-12-23 | **Drive Devilbiss Oxygen Concentrator Price In Nepal** | NPR 90000 | [Read Guide](./products/drive-devilbiss-oxygen-concentrator-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/drive-devilbiss-oxygen-concentrator-price-in-nepal/) |
 
 ---
 
-## Pillar Buying Guides & Blogs (3 live in `blogs/`)
+## Pillar Buying Guides & Blogs (4 live in `blogs/`)
 
 | Date | Guide Title | Primary Keyword | Read |
 |---|---|---|---|
+| 2026-12-23 | **Medicare Hospital: Complete Guide, Benefits & Best Options in Nepal (2026)** | `medicare hospital` | [Read Guide](./blogs/medicare-hospital.md) |
 | 2026-12-22 | **Oxygen Concentrator vs Oxygen Cylinder Price in Nepal (2026 Buying Guide)** | `oxygen concentrator 5 liter price in nepal` | [Read Guide](./blogs/oxygen-concentrator-vs-oxygen-cylinder-price-guide-nepal.md) |
 | 2026-12-22 | **Nebulizer Machine Price in Nepal (2026): Compressor vs Mesh Buying Guide** | `nebulizer machine price in nepal` | [Read Guide](./blogs/nebulizer-machine-buying-guide-price-in-nepal.md) |
 | 2026-12-22 | **Electric Hot Water Bag & Massage Gun Price in Nepal (2026 Winter Pain Relief Guide)** | `hot bag price in nepal` | [Read Guide](./blogs/electric-hot-water-bag-and-massage-gun-pain-relief-guide-nepal.md) |
