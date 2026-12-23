@@ -1,0 +1,14 @@
+{
+  "repo": "bhagwatimedicare-seo-blogs",
+  "cron": "15 2 * * *",
+  "brand": "Bhagwati Medicare Pvt. Ltd.",
+  "subtitle": "Medical Equipment & Home Healthcare Product Guides in Nepal",
+  "site_url": "https://www.bhagwatimedicare.com.np/",
+  "sitemap_url": "https://www.bhagwatimedicare.com.np/sitemap.xml",
+  "url_filter": "/product/",
+  "niche_type": "medical",
+  "location": "Tripureshwor, Kathmandu, Nepal (PAN: 623669932)",
+  "delivery_note": "2-hour express delivery in Kathmandu, Lalitpur & Bhaktapur, and 24–48 hour delivery across all 77 districts of Nepal.",
+  "disclaimer": "For clinical/medical equipment usage, always follow the guidance and settings prescribed by a qualified doctor.",
+  "count_per_day": 5
+}

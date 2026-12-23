@@ -1,36 +1,31 @@
-# Bhagwati Medicare — Medical Equipment & Home Healthcare Buying Guides in Nepal
+# Bhagwati Medicare Pvt. Ltd. — Medical Equipment & Home Healthcare Product Guides in Nepal
 
 Official Website: **[https://www.bhagwatimedicare.com.np/](https://www.bhagwatimedicare.com.np/)**
 
-This open documentation repository hosts structured, Nepal-focused guides, comparison tables, FAQs, and JSON-LD schema resources built from real search insights for **Bhagwati Medicare**.
+Automated daily SEO content & product guide repository for **Bhagwati Medicare Pvt. Ltd.** — publishing **5 real product guides + 1 pillar SEO blog every day at 8:00 AM Nepal Time**.
 
 ---
 
-## Published SEO Guides (`blogs/`)
+## Latest Product SEO Guides (5 live — [View Full Index](./PRODUCTS_INDEX.md))
 
-| Guide Title | Primary Topic | Read Guide |
-|---|---|---|
-| **Electric Hot Water Bag & Massage Gun Price in Nepal (2026 Winter Pain Relief Guide)** | `hot bag price in nepal` | [Read Markdown](./blogs/electric-hot-water-bag-and-massage-gun-pain-relief-guide-nepal.md) |
-| **Nebulizer Machine Price in Nepal (2026): Compressor vs Mesh Buying Guide** | `nebulizer machine price in nepal` | [Read Markdown](./blogs/nebulizer-machine-buying-guide-price-in-nepal.md) |
-| **Oxygen Concentrator vs Oxygen Cylinder Price in Nepal (2026 Buying Guide)** | `oxygen concentrator 5 liter price in nepal` | [Read Markdown](./blogs/oxygen-concentrator-vs-oxygen-cylinder-price-guide-nepal.md) |
-
----
-
-## Upcoming Content Roadmap
-
-See [`BLOG_ROADMAP.md`](./BLOG_ROADMAP.md) and [`blog_queue.json`](./blog_queue.json) for the full prioritized content plan.
-
-| # | Target Topic | Official Resource Page |
-|---:|---|---|
-| 1 | `medicare hospital` | [https://www.bhagwatimedicare.com.np/medicare-hospital-kathmandu](https://www.bhagwatimedicare.com.np/medicare-hospital-kathmandu) |
-| 2 | `hot bag price in nepal` | [https://www.bhagwatimedicare.com.np/product/relax-electric-hot-water-bag-for-back-knee-pain-relief-price-in-nepal](https://www.bhagwatimedicare.com.np/product/relax-electric-hot-water-bag-for-back-knee-pain-relief-price-in-nepal) |
-| 3 | `oxygen cylinder price in nepal` | [https://www.bhagwatimedicare.com.np/oxygen-cylinder-price-in-nepal](https://www.bhagwatimedicare.com.np/oxygen-cylinder-price-in-nepal) |
-| 4 | `nebulizer machine price in nepal` | [https://www.bhagwatimedicare.com.np/product/compressor-nebulizer-machine-piston-type-respiratory-therapy-device-for-asthma-copd-breathing-treatment-price-in-nepal](https://www.bhagwatimedicare.com.np/product/compressor-nebulizer-machine-piston-type-respiratory-therapy-device-for-asthma-copd-breathing-treatment-price-in-nepal) |
-| 5 | `oxygen concentrator 5 liter price in nepal` | [https://www.bhagwatimedicare.com.np/oxygen-concentrator-price-in-nepal](https://www.bhagwatimedicare.com.np/oxygen-concentrator-price-in-nepal) |
-| 6 | `massage gun price in nepal` | [https://www.bhagwatimedicare.com.np/product/muscle-massage-gun-deep-tissue-massager-physiotherapy-recovery-gun-with-multiple-speed-levels-price-in-nepal](https://www.bhagwatimedicare.com.np/product/muscle-massage-gun-deep-tissue-massager-physiotherapy-recovery-gun-with-multiple-speed-levels-price-in-nepal) |
-| 7 | `electric oxygen machine price in nepal` | [https://www.bhagwatimedicare.com.np/product/oxygen-concentrator-5l-price-in-nepal](https://www.bhagwatimedicare.com.np/product/oxygen-concentrator-5l-price-in-nepal) |
-| 8 | `hospital bed price in nepal` | [https://www.bhagwatimedicare.com.np/product/single-function-hospital-bed-with-mattress-price-in-nepal](https://www.bhagwatimedicare.com.np/product/single-function-hospital-bed-with-mattress-price-in-nepal) |
+| Date | Product | Price in Nepal | Guide | Official Page |
+|---|---|---|---|---|
+| 2026-12-23 | **Oxygen Concentrator 5l Price In Nepal** | NPR 49000 | [Read Guide](./products/oxygen-concentrator-5l-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/oxygen-concentrator-5l-price-in-nepal/) |
+| 2026-12-23 | **Owgels 5l Oxygen Concentrator Price In Nepal** | NPR 55000 | [Read Guide](./products/owgels-5l-oxygen-concentrator-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/owgels-5l-oxygen-concentrator-price-in-nepal/) |
+| 2026-12-23 | **Longfian Scitech Jay 5bw Medical Oxygen Concentrator Price In Nepal** | NPR 52000 | [Read Guide](./products/longfian-scitech-jay-5bw-medical-oxygen-concentrator-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/longfian-scitech-jay-5bw-medical-oxygen-concentrator-price-in-nepal/) |
+| 2026-12-23 | **Dynmed Oxygen Concentrator Price In Nepal** | NPR 48000 | [Read Guide](./products/dynmed-oxygen-concentrator-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/dynmed-oxygen-concentrator-price-in-nepal/) |
+| 2026-12-23 | **Drive Devilbiss Oxygen Concentrator Price In Nepal** | NPR 90000 | [Read Guide](./products/drive-devilbiss-oxygen-concentrator-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/drive-devilbiss-oxygen-concentrator-price-in-nepal/) |
 
 ---
 
-Visit **[Bhagwati Medicare](https://www.bhagwatimedicare.com.np/)** for official product details, updated services, and direct inquiries.
+## Pillar Buying Guides & Blogs (3 live in `blogs/`)
+
+| Date | Guide Title | Primary Keyword | Read |
+|---|---|---|---|
+| 2026-12-22 | **Oxygen Concentrator vs Oxygen Cylinder Price in Nepal (2026 Buying Guide)** | `oxygen concentrator 5 liter price in nepal` | [Read Guide](./blogs/oxygen-concentrator-vs-oxygen-cylinder-price-guide-nepal.md) |
+| 2026-12-22 | **Nebulizer Machine Price in Nepal (2026): Compressor vs Mesh Buying Guide** | `nebulizer machine price in nepal` | [Read Guide](./blogs/nebulizer-machine-buying-guide-price-in-nepal.md) |
+| 2026-12-22 | **Electric Hot Water Bag & Massage Gun Price in Nepal (2026 Winter Pain Relief Guide)** | `hot bag price in nepal` | [Read Guide](./blogs/electric-hot-water-bag-and-massage-gun-pain-relief-guide-nepal.md) |
+
+---
+
+Visit **[Bhagwati Medicare Pvt. Ltd.](https://www.bhagwatimedicare.com.np/)** for live inventory, verified Nepal pricing, and direct inquiries.
