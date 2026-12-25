@@ -1,9 +1,14 @@
-# Bhagwati Medicare Pvt. Ltd. — Complete SEO Product Guides Index (15 Products)
+# Bhagwati Medicare Pvt. Ltd. — Complete SEO Product Guides Index (20 Products)
 
 Official Store: **[https://www.bhagwatimedicare.com.np/](https://www.bhagwatimedicare.com.np/)** · Auto-updated daily (+5 fresh products/day at 8:00 AM Nepal Time).
 
 | Date | Product Name | Price in Nepal | SEO Guide | Official Link |
 |---|---|---|---|---|
+| 2026-12-25 | **Three Function Electric Hospital Bed Price In Nepal** | NPR 145000 | [Read Guide](./products/three-function-electric-hospital-bed-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/three-function-electric-hospital-bed-price-in-nepal/) |
+| 2026-12-25 | **Single Function Manual Hospital Bed Price In Nepal** | NPR 29500 | [Read Guide](./products/single-function-manual-hospital-bed-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/single-function-manual-hospital-bed-price-in-nepal/) |
+| 2026-12-25 | **Icu Electric 5 Function Hospital Bed Advanced Patient Care Solution Price In Nepal** | NPR 375000 | [Read Guide](./products/icu-electric-5-function-hospital-bed-advanced-patient-care-solution-price-in-n.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/icu-electric-5-function-hospital-bed-advanced-patient-care-solution-price-in-nepal/) |
+| 2026-12-25 | **Hospital Manual Bed 2 Function Price In Nepal** | NPR 1200 | [Read Guide](./products/hospital-manual-bed-2-function-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/hospital-manual-bed-2-function-price-in-nepal/) |
+| 2026-12-25 | **Hospital Bed 3 Function Manual Price In Nepal** | NPR 80000 | [Read Guide](./products/hospital-bed-3-function-manual-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/hospital-bed-3-function-manual-price-in-nepal/) |
 | 2026-12-24 | **Ysk 5fw Oxygen Concentrator Price In Nepal** | NPR 55000 | [Read Guide](./products/ysk-5fw-oxygen-concentrator-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/ysk-5fw-oxygen-concentrator-price-in-nepal/) |
 | 2026-12-24 | **Longfian Jay 10fw Price In Nepal** | NPR 65000 | [Read Guide](./products/longfian-jay-10fw-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/longfian-jay-10fw-price-in-nepal/) |
 | 2026-12-24 | **Longfian Jay 1000p Portable Oxygen Concentrator Price In Nepal** | NPR 165000 | [Read Guide](./products/longfian-jay-1000p-portable-oxygen-concentrator-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/longfian-jay-1000p-portable-oxygen-concentrator-price-in-nepal/) |
