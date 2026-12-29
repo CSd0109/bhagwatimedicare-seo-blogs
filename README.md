@@ -6,10 +6,15 @@ Automated daily SEO content & product guide repository for **Bhagwati Medicare P
 
 ---
 
-## Latest Product SEO Guides (35 live — [View Full Index](./PRODUCTS_INDEX.md))
+## Latest Product SEO Guides (40 live — [View Full Index](./PRODUCTS_INDEX.md))
 
 | Date | Product | Price in Nepal | Guide | Official Page |
 |---|---|---|---|---|
+| 2026-12-29 | **Customization Scrubz Price In Nepal** | NPR 1200 | [Read Guide](./products/customization-scrubz-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/customization-scrubz-price-in-nepal) |
+| 2026-12-29 | **Customization Scrub1 Price In Nepal** | NPR 1200 | [Read Guide](./products/customization-scrub1-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/customization-scrub1-price-in-nepal) |
+| 2026-12-29 | **1customization Scrub Price In Nepal** | NPR 999 | [Read Guide](./products/1customization-scrub-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/1customization-scrub-price-in-nepal) |
+| 2026-12-29 | **0customization Scrub Price In Nepal** | NPR 1200 | [Read Guide](./products/0customization-scrub-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/0customization-scrub-price-in-nepal) |
+| 2026-12-29 | **0 Customization Scrub Price In Nepal** | NPR 1200 | [Read Guide](./products/0-customization-scrub-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/0-customization-scrub-price-in-nepal) |
 | 2026-12-28 | **Pulsoximeter Professional Portable Finger Oximeter Hylogy Price In Nepal** | NPR 2000 | [Read Guide](./products/pulsoximeter-professional-portable-finger-oximeter-hylogy-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/pulsoximeter-professional-portable-finger-oximeter-hylogy-price-in-nepal) |
 | 2026-12-28 | **Pediatric Pulse Oximeter Child Finger Spo Pulse Monitor Price In Nepal** | NPR 2500 | [Read Guide](./products/pediatric-pulse-oximeter-child-finger-spo-pulse-monitor-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/pediatric-pulse-oximeter-child-finger-spo-pulse-monitor-price-in-nepal) |
 | 2026-12-28 | **Jumper Digital Spo2 Blood Oxygen Saturation Pulse Oximeter And Heart Rate Monitor Perfect For Home Care And Outdoor Activities Price In Nepal** | NPR 2500 | [Read Guide](./products/jumper-digital-spo2-blood-oxygen-saturation-pulse-oximeter-and-heart-rate-moni.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/jumper-digital-spo2-blood-oxygen-saturation-pulse-oximeter-and-heart-rate-monitor-perfect-for-home-care-and-outdoor-activities-price-in-nepal) |
@@ -25,18 +30,14 @@ Automated daily SEO content & product guide repository for **Bhagwati Medicare P
 | 2026-12-26 | **Five Function Electric Bed Price In Nepal** | NPR 165000 | [Read Guide](./products/five-function-electric-bed-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/five-function-electric-bed-price-in-nepal/) |
 | 2026-12-26 | **Examination Table Couch Bed Price In Nepal** | NPR 17500 | [Read Guide](./products/examination-table-couch-bed-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/examination-table-couch-bed-price-in-nepal/) |
 | 2026-12-26 | **5 Function Electric Patient Beds With Hdpp Price In Nepal** | NPR 118000 | [Read Guide](./products/5-function-electric-patient-beds-with-hdpp-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/5-function-electric-patient-beds-with-hdpp-price-in-nepal/) |
-| 2026-12-25 | **Three Function Electric Hospital Bed Price In Nepal** | NPR 145000 | [Read Guide](./products/three-function-electric-hospital-bed-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/three-function-electric-hospital-bed-price-in-nepal/) |
-| 2026-12-25 | **Single Function Manual Hospital Bed Price In Nepal** | NPR 29500 | [Read Guide](./products/single-function-manual-hospital-bed-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/single-function-manual-hospital-bed-price-in-nepal/) |
-| 2026-12-25 | **Icu Electric 5 Function Hospital Bed Advanced Patient Care Solution Price In Nepal** | NPR 375000 | [Read Guide](./products/icu-electric-5-function-hospital-bed-advanced-patient-care-solution-price-in-n.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/icu-electric-5-function-hospital-bed-advanced-patient-care-solution-price-in-nepal/) |
-| 2026-12-25 | **Hospital Manual Bed 2 Function Price In Nepal** | NPR 1200 | [Read Guide](./products/hospital-manual-bed-2-function-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/hospital-manual-bed-2-function-price-in-nepal/) |
-| 2026-12-25 | **Hospital Bed 3 Function Manual Price In Nepal** | NPR 80000 | [Read Guide](./products/hospital-bed-3-function-manual-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/hospital-bed-3-function-manual-price-in-nepal/) |
 
 ---
 
-## Pillar Buying Guides & Blogs (9 live in `blogs/`)
+## Pillar Buying Guides & Blogs (10 live in `blogs/`)
 
 | Date | Guide Title | Primary Keyword | Read |
 |---|---|---|---|
+| 2026-12-29 | **Toilet Chair Price In Nepal (2026 Buying Guide, Features & Tips)** | `toilet chair price in nepal` | [Read Guide](./blogs/toilet-chair-price-in-nepal.md) |
 | 2026-12-28 | **Hiv Test Kit Price In Nepal (2026 Buying Guide, Features & Tips)** | `hiv test kit price in nepal` | [Read Guide](./blogs/hiv-test-kit-price-in-nepal.md) |
 | 2026-12-27 | **Hospital Bed Price In Nepal (2026 Buying Guide, Features & Tips)** | `hospital bed price in nepal` | [Read Guide](./blogs/hospital-bed-price-in-nepal.md) |
 | 2026-12-26 | **Electric Oxygen Machine Price In Nepal (2026 Buying Guide, Features & Tips)** | `electric oxygen machine price in nepal` | [Read Guide](./blogs/electric-oxygen-machine-price-in-nepal.md) |
