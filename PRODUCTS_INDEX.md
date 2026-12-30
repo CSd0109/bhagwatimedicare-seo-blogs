@@ -1,9 +1,14 @@
-# Bhagwati Medicare Pvt. Ltd. — Complete SEO Product Guides Index (40 Products)
+# Bhagwati Medicare Pvt. Ltd. — Complete SEO Product Guides Index (45 Products)
 
 Official Store: **[https://www.bhagwatimedicare.com.np/](https://www.bhagwatimedicare.com.np/)** · Auto-updated daily (+5 fresh products/day at 8:00 AM Nepal Time).
 
 | Date | Product Name | Price in Nepal | SEO Guide | Official Link |
 |---|---|---|---|---|
+| 2026-12-30 | **Customization Scrubx Price In Nepal** | NPR 1200 | [Read Guide](./products/customization-scrubx-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/customization-scrubx-price-in-nepal) |
+| 2026-12-30 | **Customization Scrub0 Price In Nepal** | NPR 1200 | [Read Guide](./products/customization-scrub0-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/customization-scrub0-price-in-nepal) |
+| 2026-12-30 | **Customization Scrub Z Price In Nepal** | NPR 1200 | [Read Guide](./products/customization-scrub-z-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/customization-scrub-z-price-in-nepal) |
+| 2026-12-30 | **Customization Scrub 1 Price In Nepal** | NPR 1200 | [Read Guide](./products/customization-scrub-1-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/customization-scrub-1-price-in-nepal) |
+| 2026-12-30 | **Customization Scrub 0 Price In Nepal** | NPR 1200 | [Read Guide](./products/customization-scrub-0-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/customization-scrub-0-price-in-nepal) |
 | 2026-12-29 | **Customization Scrubz Price In Nepal** | NPR 1200 | [Read Guide](./products/customization-scrubz-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/customization-scrubz-price-in-nepal) |
 | 2026-12-29 | **Customization Scrub1 Price In Nepal** | NPR 1200 | [Read Guide](./products/customization-scrub1-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/customization-scrub1-price-in-nepal) |
 | 2026-12-29 | **1customization Scrub Price In Nepal** | NPR 999 | [Read Guide](./products/1customization-scrub-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/1customization-scrub-price-in-nepal) |
