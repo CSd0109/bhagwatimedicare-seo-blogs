@@ -6,10 +6,15 @@ Automated daily SEO content & product guide repository for **Bhagwati Medicare P
 
 ---
 
-## Latest Product SEO Guides (45 live — [View Full Index](./PRODUCTS_INDEX.md))
+## Latest Product SEO Guides (50 live — [View Full Index](./PRODUCTS_INDEX.md))
 
 | Date | Product | Price in Nepal | Guide | Official Page |
 |---|---|---|---|---|
+| 2026-12-31 | **Novel Adult Diapers Unisex High Absorbency Leak Proof Disposable Incontinence Diapers For Men Women Price In Nepal** | NPR 1200 | [Read Guide](./products/novel-adult-diapers-unisex-high-absorbency-leak-proof-disposable-incontinence-.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/novel-adult-diapers-unisex-high-absorbency-leak-proof-disposable-incontinence-diapers-for-men-women-price-in-nepal) |
+| 2026-12-31 | **Gcg Adult Diapers Unisex High Absorbency Leak Proof Disposable Incontinence Diapers For Men Women Sizemlxlxxl Price In Nepal** | NPR 1200 | [Read Guide](./products/gcg-adult-diapers-unisex-high-absorbency-leak-proof-disposable-incontinence-di.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/gcg-adult-diapers-unisex-high-absorbency-leak-proof-disposable-incontinence-diapers-for-men-women-sizemlxlxxl-price-in-nepal) |
+| 2026-12-31 | **Festive Care Adult Diaper Unisex High Absorbency Leak Proof Disposable Diapers For Men Women Size Mlxlxxl Price In Nepal** | NPR 1200 | [Read Guide](./products/festive-care-adult-diaper-unisex-high-absorbency-leak-proof-disposable-diapers.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/festive-care-adult-diaper-unisex-high-absorbency-leak-proof-disposable-diapers-for-men-women-size-mlxlxxl-price-in-nepal) |
+| 2026-12-31 | **Adult Diapers Disposable Unisex High Absorbency Leak Proof Incontinence Diapers For Men Women Size Mlxlxxl Price In Nepal** | NPR 1200 | [Read Guide](./products/adult-diapers-disposable-unisex-high-absorbency-leak-proof-incontinence-diaper.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/adult-diapers-disposable-unisex-high-absorbency-leak-proof-incontinence-diapers-for-men-women-size-mlxlxxl-price-in-nepal) |
+| 2026-12-31 | **Adult Diaper Unisex Leak Proof Disposable Incontinence Diapers For Men Women With High Absorbency Skin Protection Sizemlxlxxl Price In Nepal** | NPR 1200 | [Read Guide](./products/adult-diaper-unisex-leak-proof-disposable-incontinence-diapers-for-men-women-w.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/adult-diaper-unisex-leak-proof-disposable-incontinence-diapers-for-men-women-with-high-absorbency-skin-protection-sizemlxlxxl-price-in-nepal) |
 | 2026-12-30 | **Customization Scrubx Price In Nepal** | NPR 1200 | [Read Guide](./products/customization-scrubx-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/customization-scrubx-price-in-nepal) |
 | 2026-12-30 | **Customization Scrub0 Price In Nepal** | NPR 1200 | [Read Guide](./products/customization-scrub0-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/customization-scrub0-price-in-nepal) |
 | 2026-12-30 | **Customization Scrub Z Price In Nepal** | NPR 1200 | [Read Guide](./products/customization-scrub-z-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/customization-scrub-z-price-in-nepal) |
@@ -25,18 +30,14 @@ Automated daily SEO content & product guide repository for **Bhagwati Medicare P
 | 2026-12-28 | **Jumper Digital Spo2 Blood Oxygen Saturation Pulse Oximeter And Heart Rate Monitor Perfect For Home Care And Outdoor Activities Price In Nepal** | NPR 2500 | [Read Guide](./products/jumper-digital-spo2-blood-oxygen-saturation-pulse-oximeter-and-heart-rate-moni.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/jumper-digital-spo2-blood-oxygen-saturation-pulse-oximeter-and-heart-rate-monitor-perfect-for-home-care-and-outdoor-activities-price-in-nepal) |
 | 2026-12-28 | **Finger Pulse Oximeter Zm 700 01 Price In Nepal** | NPR 1200 | [Read Guide](./products/finger-pulse-oximeter-zm-700-01-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/finger-pulse-oximeter-zm-700-01-price-in-nepal) |
 | 2026-12-28 | **Choicemmed C29 Pulse Oximeter Fingertip Pulse Oximeter Blood Oxygen Saturation Monitor Price In Nepal** | NPR 1650 | [Read Guide](./products/choicemmed-c29-pulse-oximeter-fingertip-pulse-oximeter-blood-oxygen-saturation.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/choicemmed-c29-pulse-oximeter-fingertip-pulse-oximeter-blood-oxygen-saturation-monitor-price-in-nepal) |
-| 2026-12-27 | **Tynor Bed Back Rest Back Rest Bed Chair For Comfort Support For Reading Relaxation Foldable Portable Universal Size 1 Unit Grey Price In Nepal** | NPR 3500 | [Read Guide](./products/tynor-bed-back-rest-back-rest-bed-chair-for-comfort-support-for-reading-relaxa.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/tynor-bed-back-rest-back-rest-bed-chair-for-comfort-support-for-reading-relaxation-foldable-portable-universal-size-1-unit-grey-price-in-nepal) |
-| 2026-12-27 | **Technocare Nt1c Handheld Pulse Oximeter Fingertip Blood Oxygen Saturation Spo2 Pulse Rate Monitor Price In Nepal** | NPR 10500 | [Read Guide](./products/technocare-nt1c-handheld-pulse-oximeter-fingertip-blood-oxygen-saturation-spo2.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/technocare-nt1c-handheld-pulse-oximeter-fingertip-blood-oxygen-saturation-spo2-pulse-rate-monitor-price-in-nepal) |
-| 2026-12-27 | **Handheld Pulse Oximeter Nt1c For Continuous Measure Blood Oxygen For Newbornbabyadult Price In Nepal** | NPR 12000 | [Read Guide](./products/handheld-pulse-oximeter-nt1c-for-continuous-measure-blood-oxygen-for-newbornba.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/handheld-pulse-oximeter-nt1c-for-continuous-measure-blood-oxygen-for-newbornbabyadult-price-in-nepal) |
-| 2026-12-27 | **Cardiac Table Over Bed Table Food Table Price In Nepal** | NPR 5999 | [Read Guide](./products/cardiac-table-over-bed-table-food-table-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/cardiac-table-over-bed-table-food-table-price-in-nepal) |
-| 2026-12-27 | **Accompanying Chair Bed Price In Nepal** | NPR 18000 | [Read Guide](./products/accompanying-chair-bed-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/accompanying-chair-bed-price-in-nepal) |
 
 ---
 
-## Pillar Buying Guides & Blogs (11 live in `blogs/`)
+## Pillar Buying Guides & Blogs (12 live in `blogs/`)
 
 | Date | Guide Title | Primary Keyword | Read |
 |---|---|---|---|
+| 2026-12-31 | **Knee Cap: Complete Guide, Benefits & Best Options in Nepal (2026)** | `knee cap` | [Read Guide](./blogs/knee-cap.md) |
 | 2026-12-30 | **Neck Pillow Price In Nepal (2026 Buying Guide, Features & Tips)** | `neck pillow price in nepal` | [Read Guide](./blogs/neck-pillow-price-in-nepal.md) |
 | 2026-12-29 | **Toilet Chair Price In Nepal (2026 Buying Guide, Features & Tips)** | `toilet chair price in nepal` | [Read Guide](./blogs/toilet-chair-price-in-nepal.md) |
 | 2026-12-28 | **Hiv Test Kit Price In Nepal (2026 Buying Guide, Features & Tips)** | `hiv test kit price in nepal` | [Read Guide](./blogs/hiv-test-kit-price-in-nepal.md) |
