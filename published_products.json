@@ -49,7 +49,12 @@
     "https://www.bhagwatimedicare.com.np/product/adult-diapers-disposable-unisex-high-absorbency-leak-proof-incontinence-diapers-for-men-women-size-mlxlxxl-price-in-nepal",
     "https://www.bhagwatimedicare.com.np/product/novel-adult-diapers-unisex-high-absorbency-leak-proof-disposable-incontinence-diapers-for-men-women-price-in-nepal",
     "https://www.bhagwatimedicare.com.np/product/festive-care-adult-diaper-unisex-high-absorbency-leak-proof-disposable-diapers-for-men-women-size-mlxlxxl-price-in-nepal",
-    "https://www.bhagwatimedicare.com.np/product/adult-diaper-unisex-leak-proof-disposable-incontinence-diapers-for-men-women-with-high-absorbency-skin-protection-sizemlxlxxl-price-in-nepal"
+    "https://www.bhagwatimedicare.com.np/product/adult-diaper-unisex-leak-proof-disposable-incontinence-diapers-for-men-women-with-high-absorbency-skin-protection-sizemlxlxxl-price-in-nepal",
+    "https://www.bhagwatimedicare.com.np/product/cocoon-buds-premium-baby-diaper-ultra-soft-leak-proof-highly-absorbent-diapers-for-babies-size-nbsmlxlxxl-price-in-nepal",
+    "https://www.bhagwatimedicare.com.np/product/zuvara-feather-diaper-pants-ultra-soft-leak-proof-high-absorbency-premium-baby-diaper-pants-sizesmlxlxxl-price-in-nepal",
+    "https://www.bhagwatimedicare.com.np/product/k-life-tens-unit-digital-pain-relief-machine-electronic-nerve-stimulator-for-physiotherapy-muscle-recovery-rehabilitation-price-in-nepal",
+    "https://www.bhagwatimedicare.com.np/product/jumper-lpa11-tens-therapy-device-digital-pain-relief-electrotherapy-machine-with-ems-massage-muscle-stimulator-price-in-nepal",
+    "https://www.bhagwatimedicare.com.np/product/tens-machine-unit-muscle-stimulator-back-pain-relief-4-electrodesunit-pads-period-pain-simulator-muscle-recovery-growth-stim-machine-electrotherapy-tens-machine-price-in-nepal"
   ],
   "history": [
     {
@@ -351,6 +356,36 @@
       "name": "Adult Diaper Unisex Leak Proof Disposable Incontinence Diapers For Men Women With High Absorbency Skin Protection Sizemlxlxxl Price In Nepal",
       "file": "products/adult-diaper-unisex-leak-proof-disposable-incontinence-diapers-for-men-women-w.md",
       "url": "https://www.bhagwatimedicare.com.np/product/adult-diaper-unisex-leak-proof-disposable-incontinence-diapers-for-men-women-with-high-absorbency-skin-protection-sizemlxlxxl-price-in-nepal"
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Cocoon Buds Premium Baby Diaper Ultra Soft Leak Proof Highly Absorbent Diapers For Babies Size Nbsmlxlxxl Price In Nepal",
+      "file": "products/cocoon-buds-premium-baby-diaper-ultra-soft-leak-proof-highly-absorbent-diapers.md",
+      "url": "https://www.bhagwatimedicare.com.np/product/cocoon-buds-premium-baby-diaper-ultra-soft-leak-proof-highly-absorbent-diapers-for-babies-size-nbsmlxlxxl-price-in-nepal"
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Zuvara Feather Diaper Pants Ultra Soft Leak Proof High Absorbency Premium Baby Diaper Pants Sizesmlxlxxl Price In Nepal",
+      "file": "products/zuvara-feather-diaper-pants-ultra-soft-leak-proof-high-absorbency-premium-baby.md",
+      "url": "https://www.bhagwatimedicare.com.np/product/zuvara-feather-diaper-pants-ultra-soft-leak-proof-high-absorbency-premium-baby-diaper-pants-sizesmlxlxxl-price-in-nepal"
+    },
+    {
+      "date": "2027-01-01",
+      "name": "K Life Tens Unit Digital Pain Relief Machine Electronic Nerve Stimulator For Physiotherapy Muscle Recovery Rehabilitation Price In Nepal",
+      "file": "products/k-life-tens-unit-digital-pain-relief-machine-electronic-nerve-stimulator-for-p.md",
+      "url": "https://www.bhagwatimedicare.com.np/product/k-life-tens-unit-digital-pain-relief-machine-electronic-nerve-stimulator-for-physiotherapy-muscle-recovery-rehabilitation-price-in-nepal"
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Jumper Lpa11 Tens Therapy Device Digital Pain Relief Electrotherapy Machine With Ems Massage Muscle Stimulator Price In Nepal",
+      "file": "products/jumper-lpa11-tens-therapy-device-digital-pain-relief-electrotherapy-machine-wi.md",
+      "url": "https://www.bhagwatimedicare.com.np/product/jumper-lpa11-tens-therapy-device-digital-pain-relief-electrotherapy-machine-with-ems-massage-muscle-stimulator-price-in-nepal"
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Tens Machine Unit Muscle Stimulator Back Pain Relief 4 Electrodesunit Pads Period Pain Simulator Muscle Recovery Growth Stim Machine Electrotherapy Tens Machine Price In Nepal",
+      "file": "products/tens-machine-unit-muscle-stimulator-back-pain-relief-4-electrodesunit-pads-per.md",
+      "url": "https://www.bhagwatimedicare.com.np/product/tens-machine-unit-muscle-stimulator-back-pain-relief-4-electrodesunit-pads-period-pain-simulator-muscle-recovery-growth-stim-machine-electrotherapy-tens-machine-price-in-nepal"
     }
   ]
 }
