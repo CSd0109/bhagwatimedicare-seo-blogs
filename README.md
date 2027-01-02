@@ -6,10 +6,15 @@ Automated daily SEO content & product guide repository for **Bhagwati Medicare P
 
 ---
 
-## Latest Product SEO Guides (55 live — [View Full Index](./PRODUCTS_INDEX.md))
+## Latest Product SEO Guides (60 live — [View Full Index](./PRODUCTS_INDEX.md))
 
 | Date | Product | Price in Nepal | Guide | Official Page |
 |---|---|---|---|---|
+| 2027-01-02 | **Tens Ms Combo Machine Tens Machine 2ch With Mini Muscle Stimulator Combo Machine For Physiotherapy Electrotherapy Device Price In Nepal** | NPR 8300 | [Read Guide](./products/tens-ms-combo-machine-tens-machine-2ch-with-mini-muscle-stimulator-combo-machi.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/tens-ms-combo-machine-tens-machine-2ch-with-mini-muscle-stimulator-combo-machine-for-physiotherapy-electrotherapy-device-price-in-nepal) |
+| 2027-01-02 | **Power One P312 Hearing Aid Batteries Zinc Air Size 312 Long Life Batteries For Bte Hearing Aids German Technology Price In Nepal** | NPR 1200 | [Read Guide](./products/power-one-p312-hearing-aid-batteries-zinc-air-size-312-long-life-batteries-for.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/power-one-p312-hearing-aid-batteries-zinc-air-size-312-long-life-batteries-for-bte-hearing-aids-german-technology-price-in-nepal) |
+| 2027-01-02 | **Portable 2 Channel Tens Electrotherapy Machine Pain Relief Physiotherapy Device Price In Nepal** | NPR 5000 | [Read Guide](./products/portable-2-channel-tens-electrotherapy-machine-pain-relief-physiotherapy-devic.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/portable-2-channel-tens-electrotherapy-machine-pain-relief-physiotherapy-device-price-in-nepal) |
+| 2027-01-02 | **Mini Tens 2 Channel Electrotherapy Machine Portable Physiotherapy Device For Pain Relief Muscle Stimulation Price In Nepal** | NPR 5500 | [Read Guide](./products/mini-tens-2-channel-electrotherapy-machine-portable-physiotherapy-device-for-p.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/mini-tens-2-channel-electrotherapy-machine-portable-physiotherapy-device-for-pain-relief-muscle-stimulation-price-in-nepal) |
+| 2027-01-02 | **Cr2032 Glucometer Battery 3v Lithium Coin Cell Long Life Button Battery For Blood Glucose Meter Thermometer Medical Devices Price In Nepal** | NPR 1200 | [Read Guide](./products/cr2032-glucometer-battery-3v-lithium-coin-cell-long-life-button-battery-for-bl.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/cr2032-glucometer-battery-3v-lithium-coin-cell-long-life-button-battery-for-blood-glucose-meter-thermometer-medical-devices-price-in-nepal) |
 | 2027-01-01 | **Zuvara Feather Diaper Pants Ultra Soft Leak Proof High Absorbency Premium Baby Diaper Pants Sizesmlxlxxl Price In Nepal** | NPR 1200 | [Read Guide](./products/zuvara-feather-diaper-pants-ultra-soft-leak-proof-high-absorbency-premium-baby.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/zuvara-feather-diaper-pants-ultra-soft-leak-proof-high-absorbency-premium-baby-diaper-pants-sizesmlxlxxl-price-in-nepal) |
 | 2027-01-01 | **Tens Machine Unit Muscle Stimulator Back Pain Relief 4 Electrodesunit Pads Period Pain Simulator Muscle Recovery Growth Stim Machine Electrotherapy Tens Machine Price In Nepal** | NPR 10500 | [Read Guide](./products/tens-machine-unit-muscle-stimulator-back-pain-relief-4-electrodesunit-pads-per.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/tens-machine-unit-muscle-stimulator-back-pain-relief-4-electrodesunit-pads-period-pain-simulator-muscle-recovery-growth-stim-machine-electrotherapy-tens-machine-price-in-nepal) |
 | 2027-01-01 | **K Life Tens Unit Digital Pain Relief Machine Electronic Nerve Stimulator For Physiotherapy Muscle Recovery Rehabilitation Price In Nepal** | NPR 1200 | [Read Guide](./products/k-life-tens-unit-digital-pain-relief-machine-electronic-nerve-stimulator-for-p.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/k-life-tens-unit-digital-pain-relief-machine-electronic-nerve-stimulator-for-physiotherapy-muscle-recovery-rehabilitation-price-in-nepal) |
@@ -25,18 +30,14 @@ Automated daily SEO content & product guide repository for **Bhagwati Medicare P
 | 2026-12-30 | **Customization Scrub Z Price In Nepal** | NPR 1200 | [Read Guide](./products/customization-scrub-z-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/customization-scrub-z-price-in-nepal) |
 | 2026-12-30 | **Customization Scrub 1 Price In Nepal** | NPR 1200 | [Read Guide](./products/customization-scrub-1-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/customization-scrub-1-price-in-nepal) |
 | 2026-12-30 | **Customization Scrub 0 Price In Nepal** | NPR 1200 | [Read Guide](./products/customization-scrub-0-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/customization-scrub-0-price-in-nepal) |
-| 2026-12-29 | **Customization Scrubz Price In Nepal** | NPR 1200 | [Read Guide](./products/customization-scrubz-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/customization-scrubz-price-in-nepal) |
-| 2026-12-29 | **Customization Scrub1 Price In Nepal** | NPR 1200 | [Read Guide](./products/customization-scrub1-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/customization-scrub1-price-in-nepal) |
-| 2026-12-29 | **1customization Scrub Price In Nepal** | NPR 999 | [Read Guide](./products/1customization-scrub-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/1customization-scrub-price-in-nepal) |
-| 2026-12-29 | **0customization Scrub Price In Nepal** | NPR 1200 | [Read Guide](./products/0customization-scrub-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/0customization-scrub-price-in-nepal) |
-| 2026-12-29 | **0 Customization Scrub Price In Nepal** | NPR 1200 | [Read Guide](./products/0-customization-scrub-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/0-customization-scrub-price-in-nepal) |
 
 ---
 
-## Pillar Buying Guides & Blogs (13 live in `blogs/`)
+## Pillar Buying Guides & Blogs (14 live in `blogs/`)
 
 | Date | Guide Title | Primary Keyword | Read |
 |---|---|---|---|
+| 2027-01-02 | **Knee Brace Price In Nepal (2026 Buying Guide, Features & Tips)** | `knee brace price in nepal` | [Read Guide](./blogs/knee-brace-price-in-nepal.md) |
 | 2027-01-01 | **Bipap Machine Price In Nepal (2026 Buying Guide, Features & Tips)** | `bipap machine price in nepal` | [Read Guide](./blogs/bipap-machine-price-in-nepal.md) |
 | 2026-12-31 | **Knee Cap: Complete Guide, Benefits & Best Options in Nepal (2026)** | `knee cap` | [Read Guide](./blogs/knee-cap.md) |
 | 2026-12-30 | **Neck Pillow Price In Nepal (2026 Buying Guide, Features & Tips)** | `neck pillow price in nepal` | [Read Guide](./blogs/neck-pillow-price-in-nepal.md) |
